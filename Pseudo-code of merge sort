@@ -1,0 +1,42 @@
+## **Merge Sort Pseudocode (ADA)**
+
+**1. Main Merge Sort Algorithm**
+
+```
+MERGE_SORT(A, low, high)
+
+1. If low < high then
+2.     mid = (low + high) / 2
+3.     MERGE_SORT(A, low, mid)
+4.     MERGE_SORT(A, mid + 1, high)
+5.     MERGE(A, low, mid, high)
+6. End If
+```
+
+2. Merge Algorithm
+
+MERGE(A, low, mid, high)
+
+1. Create temporary arrays L and R
+2. Compare elements of L and R
+3. Copy the smaller element into A
+4. Repeat until one array becomes empty
+5. Copy remaining elements into A
+6. Stop
+```
+
+### **Understanding the steps**
+
+| Step   | Meaning              |
+| ------ | -------------------- |
+| Line 2 | Find middle position |
+| Line 3 | Divide left half     |
+| Line 4 | Divide right half    |
+| Line 5 | Merge sorted halves  |
+
+**Remember for exam:**
+
+- `MERGE_SORT` → Divide and Conquer.
+- `MERGE` → Combines sorted sub-arrays.
+- Time Complexity → O(n log n).
+- Space Complexity → O(n).
