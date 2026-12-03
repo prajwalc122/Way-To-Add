@@ -1,0 +1,30 @@
+# Database Schema
+
+### Definition:
+A database schema is the logical structure or design of a database. It defines how data is organized, stored, and related in a database.
+
+### Types of Database Schema:
+
+1. **Physical Schema:** It describes how data is physically stored in the database.
+2. **Logical Schema:** It describes the structure of tables, columns, and relationships.
+3. **View Schema:** It describes how users view and access the data.
+
+### Example:
+
+Student Table:
+
+| Student_ID | Name | Age |
+|---|---|---|
+| 101 | Ravi | 20 |
+| 102 | Kumar | 21 |
+
+### Advantages of Database Schema:
+
+1. It organizes data systematically.
+2. It reduces data duplication.
+3. It maintains data consistency.
+4. It defines relationships between tables.
+5. It makes database management easier.
+
+### Conclusion:
+A database schema provides a proper structure for storing and managing data efficiently.
