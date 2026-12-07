@@ -1,0 +1,150 @@
+### RDBMS – Relational Database Management System
+
+### 1\. Definition of RDBMS
+
+RDBMS (Relational Database Management System) is a type of database management system that stores data in the form of tables consisting of rows and columns. It uses relationships between tables to organize and manage data efficiently.
+
+Example: MySQL, Oracle, PostgreSQL, Microsoft SQL Server.
+
+### 2\. Structure of RDBMS
+
+An RDBMS stores data in the form of tables.
+
+Example: Student Table
+
+| Student_ID | Name  | Course |
+| ---------- | ----- | ------ |
+| 101        | Ravi  | BCA    |
+| 102        | Kumar | BCA    |
+| 103        | Raju  | BCA    |
+
+Main components:
+
+* Table – Stores data in rows and columns.
+
+* Row – Represents a single record.
+
+* Column – Represents an attribute or field.
+
+* Primary Key – Uniquely identifies each record.
+
+* Foreign Key – Connects two tables.
+
+### 3\. Features of RDBMS
+
+* Data is stored in tables.
+
+* Tables contain rows and columns.
+
+* It supports relationships between tables.
+
+* It uses SQL (Structured Query Language).
+
+* It reduces data redundancy.
+
+* It maintains data integrity.
+
+* It provides data security.
+
+* It supports multiple users.
+
+* It provides backup and recovery facilities.
+
+* It supports data manipulation and retrieval.
+
+### 4\. Types of Keys in RDBMS
+
+* Primary Key: Uniquely identifies each record in a table.
+
+* Foreign Key: Creates a relationship between two tables.
+
+* Candidate Key: An attribute that can uniquely identify records.
+
+* Composite Key: A key consisting of two or more attributes.
+
+* Alternate Key: A candidate key that is not selected as the primary key.
+
+### 5\. Example of Relationship Between Tables
+
+Student Table
+
+| Student_ID (PK) | Name  |
+| --------------- | ----- |
+| 101             | Ravi  |
+| 102             | Kumar |
+
+Marks Table
+
+| Mark_ID | Student_ID (FK) | Marks |
+| ------- | --------------- | ----- |
+| 1       | 101             | 85    |
+| 2       | 102             | 90    |
+
+Here:
+
+* Student_ID is the Primary Key in the Student table.
+
+* Student_ID is the Foreign Key in the Marks table.
+
+* Both tables are connected using Student_ID.
+
+### 6\. Advantages of RDBMS
+
+* Reduces data duplication.
+
+* Maintains data accuracy.
+
+* Provides data security.
+
+* Easy to retrieve data using SQL.
+
+* Supports multiple users.
+
+* Maintains relationships between tables.
+
+### 7\. Disadvantages of RDBMS
+
+* Requires more storage and memory.
+
+* Can be expensive to maintain.
+
+* Complex database design can be difficult.
+
+* Requires trained database administrators.
+
+### 8\. Examples of RDBMS
+
+* MySQL
+
+* Oracle Database
+
+* Microsoft SQL Server
+
+* PostgreSQL
+
+* SQLite
+
+### 9\. Real-World Applications
+
+* Banking – Stores customer accounts and transaction details.
+
+* Colleges – Stores student details, marks and attendance.
+
+* Hospitals – Stores patient and doctor information.
+
+* Railway Reservation – Stores passenger and ticket details.
+
+* E-commerce – Stores products, customers and orders.
+
+### Quick Revision for Exam
+
+| Question                | Important point                       |
+| ----------------------- | ------------------------------------- |
+| What is RDBMS?          | Data stored in related tables         |
+| Full form               | Relational Database Management System |
+| What is a row?          | Record                                |
+| What is a column?       | Attribute                             |
+| What is a Primary Key?  | Uniquely identifies a record          |
+| What is a Foreign Key?  | Connects two tables                   |
+| Which language is used? | SQL                                   |
+| Give two examples       | MySQL and Oracle                      |
