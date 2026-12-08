@@ -1,0 +1,38 @@
+## **1. IPv4 (Internet Protocol Version 4)**
+
+**Definition:** IPv4 is the fourth version of the Internet Protocol. It uses a 32-bit address to identify devices connected to a network.
+
+**6 Important Points:**
+
+1. IPv4 uses a **32-bit address**.
+2. It contains **four octets** separated by dots.
+3. Each octet contains 8 bits.
+4. It supports approximately **4.3 billion unique addresses**.
+5. It uses decimal numbers ranging from 0 to 255 in each octet.
+6. Example: `192.168.1.1`
+
+## **2. IPv6 (Internet Protocol Version 6)**
+
+**Definition:** IPv6 is the latest version of the Internet Protocol. It uses a 128-bit address to identify devices connected to a network.
+
+**6 Important Points:**
+
+1. IPv6 uses a **128-bit address**.
+2. It contains **eight groups** separated by colons.
+3. Each group contains 16 bits.
+4. It provides a very large number of unique IP addresses.
+5. It uses hexadecimal numbers (0–9 and A–F).
+6. Example: `2001:0DB8:0000:0000:0000:0000:0000:0001`
+
+## **Difference between IPv4 and IPv6**
+
+| IPv4                                             | IPv6                                        |
+| ------------------------------------------------ | ------------------------------------------- |
+| 1. Uses 32-bit address.                          | Uses 128-bit address.                       |
+| 2. Has four octets.                              | Has eight groups.                           |
+| 3. Uses dots (.).                                | Uses colons (:).                            |
+| 4. Uses decimal numbers.                         | Uses hexadecimal numbers.                   |
+| 5. Supports approximately 4.3 billion addresses. | Supports a much larger number of addresses. |
+| 6. Example: 192.168.1.1                          | Example: 2001:DB8::1                        |
+
+**Exam Tip:** Remember: IPv4 = 32 bits, IPv6 = 128 bits. This is the most important difference.
