@@ -1,0 +1,13 @@
+HOW WEB BROWSER ESTABLISH CONNECTION WITH THE WEB SERVER?
+
+- web browser establish communication with web server using HTTP or HTTPS.
+
+Communication steps:-
+
+1)URL entry:- the user enters a URL into a website browser .
+2)DNS LOOKUP:- web browser used to convert the DNS (ex-google.com)(domain name system )into the IP addressing (159.44.00).
+3)Connection Establishment:-web browser establish connection with web server .
+4)HTTP request:-the browser sends the requested webpage to server.
+5)Server Process:- recieving the request and process for that web page.
+6)HTTP response:- the processed request web page back to the web browser.
+7)Display:- the web browser displays the user query.
