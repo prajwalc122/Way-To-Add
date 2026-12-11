@@ -1,0 +1,122 @@
+DBMS – Quick Revision (BCA 3rd Semester)
+Let's revise DBMS quickly for your semester exam. I'll keep definitions simple and important points in exam-ready English.
+1. DBMS Basics
+DBMS (Database Management System):
+
+A DBMS is software used to create, store, manage, retrieve and manipulate data in a database.
+
+Examples: Oracle, MySQL, PostgreSQL, MS Access.
+
+Advantages of DBMS:
+1. Reduces data redundancy.
+2. Improves data security.
+3. Maintains data consistency.
+4. Provides data sharing.
+5. Supports backup and recovery.
+Disadvantages:
+1. High cost.
+2. Requires skilled people.
+3. Complex to manage.
+4. Requires more memory and storage.
+2. Important DBMS Terminology
+Term	Meaning
+Data	Raw facts and figures
+Database	Organized collection of data
+Table	Data arranged in rows and columns
+Tuple	A row in a table
+Attribute	A column in a table
+Schema	Structure of a database
+Instance	Data stored at a particular time
+Primary Key	Uniquely identifies each record
+Foreign Key	Connects two tables
+
+3. Types of DBMS
+1. Hierarchical DBMS: Data is organized in a tree structure.
+2. Network DBMS: Data is organized using interconnected records.
+3. Relational DBMS: Data is stored in tables.
+4. Object-Oriented DBMS: Data is stored as objects.
+4. Keys in DBMS
+Key	Definition
+Primary Key	Uniquely identifies each record
+Foreign Key	References the primary key of another table
+Candidate Key	Minimal attribute that uniquely identifies a record
+Super Key	Attribute or combination of attributes that uniquely identifies a record
+Alternate Key	Candidate key not selected as primary key
+Composite Key	Key consisting of two or more attributes
+
+5. SQL – Important Commands
+SQL stands for Structured Query Language.
+
+There are five major categories:
+Category	Commands	Purpose
+DDL	CREATE, ALTER, DROP, TRUNCATE	Defines database structure
+DML	INSERT, UPDATE, DELETE	Modifies data
+DQL	SELECT	Retrieves data
+DCL	GRANT, REVOKE	Controls permissions
+TCL	COMMIT, ROLLBACK, SAVEPOINT	Manages transactions
+
+Important SQL examples
+-- Create table
+CREATE TABLE Student (
+    ID NUMBER PRIMARY KEY,
+    Name VARCHAR2(30),
+    Marks NUMBER
+);
+
+-- Insert record
+INSERT INTO Student
+VALUES (1, 'Rahul', 85);
+
+-- Display records
+SELECT * FROM Student;
+
+-- Update record
+UPDATE Student
+SET Marks = 90
+WHERE ID = 1;
+
+-- Delete record
+DELETE FROM Student
+WHERE ID = 1;
+
+
+6. Constraints in DBMS
+Constraints are rules applied to table columns to maintain data accuracy.
+1. NOT NULL – Does not allow NULL values.
+2. UNIQUE – Does not allow duplicate values.
+3. PRIMARY KEY – Uniquely identifies records.
+4. FOREIGN KEY – Maintains relationships between tables.
+5. CHECK – Checks a specified condition.
+6. DEFAULT – Assigns a default value.
+7. Normalization
+Normalization is the process of organizing data to reduce redundancy and improve data integrity.
+- 1NF: Each column contains atomic values.
+- 2NF: Must be in 1NF and have no partial dependency.
+- 3NF: Must be in 2NF and have no transitive dependency.
+- BCNF: Every determinant must be a candidate key.
+8. ER Model
+ER stands for Entity Relationship Model.
+
+Important components:
+- Entity – Real-world object.
+- Attribute – Property of an entity.
+- Relationship – Association between entities.
+Common ER diagram symbols:
+Rectangle – Entity
+Oval – Attribute
+Diamond – Relationship
+
+9. Transactions and ACID Properties
+A transaction is a logical unit of work performed on a database.
+
+ACID properties:
+- Atomicity – All operations succeed or none.
+- Consistency – Database remains valid.
+- Isolation – Transactions do not interfere with each other.
+- Durability – Committed changes are permanent.
+10. Joins in SQL
+Joins are used to retrieve data from multiple tables.
+1. INNER JOIN – Returns matching records.
+2. LEFT JOIN – Returns all left table records and matching right records.
+3. RIGHT JOIN – Returns all right table records and matching left records.
+4. FULL OUTER JOIN – Returns matching and non-matching records from both tables.
