@@ -1,0 +1,246 @@
+# DATABASE SCHEMA – COMPLETE NOTES
+## BCA 3rd Semester – DBMS
+
+---
+
+## 1. What is a Database?
+
+A **Database** is an organized collection of related data that can be easily accessed, managed, updated and retrieved.
+
+**Example:** A college database stores student details, staff details, course details, marks and attendance.
+
+## 2. What is a Database Schema?
+
+A **Database Schema** is the overall logical structure or design of a database. It defines how data is organized, stored and related to each other in a database.
+
+It describes tables, columns, data types, relationships, constraints and keys.
+
+**Example:**
+
+A Student table may contain:
+
+| Student_ID | Name | Age | Course |
+|---|---|---|---|
+| 101 | Ravi | 20 | BCA |
+| 102 | Raju | 21 | BCA |
+
+Here, the structure of the Student table is called the Database Schema.
+
+## 3. Characteristics of Database Schema
+
+1. It defines the structure of a database.
+2. It describes tables and their columns.
+3. It specifies data types.
+4. It defines relationships between tables.
+5. It specifies primary keys and foreign keys.
+6. It defines constraints on data.
+7. It provides a logical design of the database.
+
+## 4. Types of Database Schema
+
+Database schema is commonly explained using three levels of database architecture.
+
+### 1. Physical Schema (Internal Level)
+
+Physical Schema describes how data is physically stored in the storage device.
+
+**Features:**
+- Defines physical storage of data.
+- Specifies file organization.
+- Describes indexes and storage structures.
+- Deals with memory and storage allocation.
+
+**Example:** How student records are stored on a hard disk.
+
+### 2. Logical Schema (Conceptual Level)
+
+Logical Schema describes the overall logical structure of the entire database.
+
+**Features:**
+- Defines tables and columns.
+- Defines relationships between tables.
+- Specifies primary keys and foreign keys.
+- Defines constraints.
+
+**Example:** Student, Course and Faculty tables with their relationships.
+
+### 3. View Schema (External Level)
+
+View Schema describes how different users view or access the database.
+
+**Features:**
+- Provides different views to different users.
+- Hides unnecessary information.
+- Improves data security.
+- Simplifies database access.
+
+**Example:** Students can view their marks, while teachers can view and update marks.
+
+## 5. Three-Level Database Architecture
+
+The three-level architecture consists of:
+
+1. External Level – User view of the database.
+2. Conceptual Level – Logical structure of the database.
+3. Internal Level – Physical storage of the database.
+
+### Diagram
+
+```text
+       USERS
+         |
+  +--------------+
+  | External     |
+  | Level        |
+  +--------------+
+         |
+  +--------------+
+  | Conceptual   |
+  | Level        |
+  +--------------+
+         |
+  +--------------+
+  | Internal     |
+  | Level        |
+  +--------------+
+         |
+   PHYSICAL STORAGE
+```
+
+## 6. Components of Database Schema
+
+### 1. Tables
+Tables are used to store data in rows and columns.
+
+### 2. Attributes
+Attributes are the columns of a table.
+
+Example: Student_ID, Name, Age.
+
+### 3. Records
+Records are the rows in a table that represent individual entries.
+
+### 4. Data Types
+Data types specify the type of values stored in a column.
+
+Examples:
+- INT – Integer values.
+- VARCHAR – Variable-length character values.
+- DATE – Date values.
+- CHAR – Fixed-length character values.
+
+### 5. Constraints
+Constraints are rules applied to table columns to maintain data accuracy and integrity.
+
+Types:
+- NOT NULL
+- UNIQUE
+- PRIMARY KEY
+- FOREIGN KEY
+- CHECK
+- DEFAULT
+
+### 6. Keys
+Keys are attributes used to identify records and establish relationships between tables.
+
+Types:
+- Primary Key
+- Foreign Key
+- Candidate Key
+- Super Key
+- Alternate Key
+- Composite Key
+
+## 7. Database Schema vs Database Instance
+
+| Database Schema | Database Instance |
+|---|---|
+| Defines database structure. | Contains actual data. |
+| Also called database design. | Also called database state. |
+| Changes rarely. | Changes frequently. |
+| Defines tables and columns. | Contains rows and records. |
+| Example: Student table structure. | Example: Student records. |
+
+## 8. Advantages of Database Schema
+
+1. Provides a clear database structure.
+2. Organizes data systematically.
+3. Reduces data redundancy through proper design.
+4. Maintains data integrity.
+5. Defines relationships between tables.
+6. Improves database security through views and access control.
+7. Makes database maintenance easier.
+
+## 9. Disadvantages of Database Schema
+
+1. Designing a schema requires planning.
+2. Changes in schema may affect applications.
+3. Complex schemas can be difficult to manage.
+4. Improper schema design can cause data redundancy.
+5. Database modification may require technical knowledge.
+
+## 10. Example of Database Schema Using SQL
+
+```sql
+CREATE TABLE Student (
+    Student_ID INT PRIMARY KEY,
+    Name VARCHAR(50) NOT NULL,
+    Age INT,
+    Course VARCHAR(30)
+);
+```
+
+In this example:
+- Student is the table name.
+- Student_ID, Name, Age and Course are attributes.
+- INT and VARCHAR are data types.
+- PRIMARY KEY uniquely identifies each student.
+- NOT NULL ensures that Name cannot be empty.
+
+## 11. Important Definitions for Exams
+
+**Database:** An organized collection of related data.
+
+**Database Schema:** The logical structure or design of a database.
+
+**Database Instance:** The actual data stored in a database at a particular time.
+
+**Physical Schema:** Describes how data is physically stored.
+
+**Logical Schema:** Describes the overall logical structure of a database.
+
+**View Schema:** Describes how users view and access the database.
+
+**Attribute:** A column in a database table.
+
+**Record:** A row in a database table.
+
+**Constraint:** A rule applied to database columns to maintain data integrity.
+
+---
+
+## 12. Important Exam Questions
+
+### 2-Mark Questions
+1. Define Database Schema.
+2. What is a Database Instance?
+3. Define Physical Schema.
+4. What is Logical Schema?
+5. Define View Schema.
+6. What is an Attribute?
+7. What is a Record?
+
+### 5-Mark Questions
+1. Explain the types of Database Schema.
+2. Differentiate between Database Schema and Database Instance.
+3. Explain the components of Database Schema.
+4. Write the characteristics of Database Schema.
+
+### 10-Mark Questions
+1. Explain Database Schema and its types with a neat diagram.
+2. Explain the three-level architecture of DBMS.
+3. Explain the components, characteristics and advantages of Database Schema.
+
+---
+
+**Exam Tip:** For a 5-mark answer, write the definition followed by the three types with examples. For a 10-mark answer, include the three-level architecture diagram, explanations and examples.
