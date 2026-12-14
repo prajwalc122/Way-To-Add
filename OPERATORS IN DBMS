@@ -1,0 +1,147 @@
+## PL/SQL Operators — Detailed Reference
+
+### 1. Arithmetic Operators
+
+Perform mathematical operations on numeric values.
+
+| Operator | Operation | Example (A=10, B=5) |
+|---|---|---|
+| `+` | Addition | `A + B` → **15** |
+| `-` | Subtraction / negation | `A - B` → **5** |
+| `*` | Multiplication | `A * B` → **50** |
+| `/` | Division | `A / B` → **2** |
+| `**` | Exponentiation | `A ** B` → **100000** |
+
+```sql
+DECLARE
+  a NUMBER := 10;  b NUMBER := 5;
+BEGIN
+  DBMS_OUTPUT.PUT_LINE('Add: '  || (a + b));   -- 15
+  DBMS_OUTPUT.PUT_LINE('Sub: '  || (a - b));   -- 5
+  DBMS_OUTPUT.PUT_LINE('Mul: '  || (a * b));   -- 50
+  DBMS_OUTPUT.PUT_LINE('Div: '  || (a / b));   -- 2
+  DBMS_OUTPUT.PUT_LINE('Exp: '  || (a ** b));  -- 100000
+END;
+/
+```
+
+---
+
+### 2. Relational (Equality) Operators
+
+Compare two values and return a **Boolean** result (`TRUE` / `FALSE` / `NULL`).
+
+| Operator | Meaning | Example |
+|---|---|---|
+| `=` | Equal to | `A = B` |
+| `<>`, `!=`, `~=`, `^=` | Not equal to | `A <> B` |
+| `<` | Less than | `A < B` |
+| `>` | Greater than | `A > B` |
+| `<=` | Less than or equal | `A <= B` |
+| `>=` | Greater than or equal | `A >= B` |
+
+---
+
+### 3. Comparison Operators
+
+These go beyond simple equality and handle patterns, ranges, and set membership.
+
+| Operator | Description | Example |
+|---|---|---|
+| `IS NULL` | Returns `TRUE` if operand is `NULL` | `x IS NULL` |
+| `LIKE` | Pattern match; `%` = zero or more chars, `_` = exactly one char | `ename LIKE 'J%SON'` matches `'JOHNSON'` |
+| `BETWEEN` | Inclusive range check: `x BETWEEN a AND b` means `x >= a AND x <= b` | `10 BETWEEN 5 AND 20` → `TRUE` |
+| `IN` | Set membership: `x IN (v1, v2, ...)` | `'m' IN ('a','b','m')` → `TRUE` |
+
+```sql
+DECLARE
+  ename VARCHAR2(20) := 'JOHNSON';
+  x     NUMBER      := 10;
+BEGIN
+  IF ename LIKE 'J%SON' THEN
+    DBMS_OUTPUT.PUT_LINE('Pattern matched.');
+  END IF;
+
+  IF x BETWEEN 5 AND 20 THEN
+    DBMS_OUTPUT.PUT_LINE('In range.');
+  END IF;
+
+  IF x IN (5, 10, 15) THEN
+    DBMS_OUTPUT.PUT_LINE('In set.');
+  END IF;
+END;
+/
+```
+
+---
+
+### 4. Logical Operators
+
+Combine or negate Boolean expressions. They follow **tri-state logic** (`TRUE`, `FALSE`, `UNKNOWN`/`NULL`).
+
+| Operator | Description | Example |
+|---|---|---|
+| `NOT` | Negates the operand | `NOT (A > B)` |
+| `AND` | `TRUE` only if **both** operands are `TRUE` | `A > 5 AND B < 10` |
+| `OR` | `TRUE` if **either** operand is `TRUE` | `A = 1 OR B = 2` |
+
+```sql
+DECLARE
+  v_age      NUMBER := 25;
+  v_salary   NUMBER := 50000;
+  v_dept     VARCHAR2(20) := 'Sales';
+BEGIN
+  IF NOT (v_age < 18) THEN
+    DBMS_OUTPUT.PUT_LINE('You are an adult.');
+  END IF;
+
+  IF v_salary > 40000 AND v_age >= 25 THEN
+    DBMS_OUTPUT.PUT_LINE('Eligible for senior role.');
+  END IF;
+
+  IF v_dept = 'Sales' OR v_dept = 'Marketing' THEN
+    DBMS_OUTPUT.PUT_LINE('Client-facing department.');
+  END IF;
+END;
+/
+```
+
+---
+
+### 5. String / Concatenation Operator
+
+| Operator | Description | Example |
+|---|---|---|
+| `\|\|` | Concatenates two strings | `'Hello' \|\| ' ' \|\| 'World'` → `'Hello World'` |
+
+---
+
+### 6. Assignment Operator
+
+| Operator | Description | Example |
+|---|---|---|
+| `:=` | Assigns a value to a variable | `x := 10;` |
+
+---
+
+### Operator Precedence (Highest → Lowest)
+
+| Priority | Operators |
+|---|---|
+| 1 | `()` — parentheses (override everything) |
+| 2 | `**` — exponentiation |
+| 3 | `+`, `-` — unary (identity / negation) |
+| 4 | `*`, `/` — multiplication, division |
+| 5 | `+`, `-`, `\|\|` — addition, subtraction, concatenation |
+| 6 | `=`, `<`, `>`, `<=`, `>=`, `<>`, `!=`, `IS NULL`, `LIKE`, `BETWEEN`, `IN` — comparison |
+| 7 | `NOT` — logical negation |
+| 8 | `AND` — logical conjunction |
+| 9 | `OR` — logical disjunction |
+
+**Key rule:** Operators of the **same** precedence are evaluated **left to right**. Use **parentheses** to override the default order:
+
+```sql
+-- Without parentheses: 5 + 12 / 4  →  5 + 3  = 8
+-- With parentheses:    (5 + 12) / 4 →  17 / 4 = 4.25
+```
+
