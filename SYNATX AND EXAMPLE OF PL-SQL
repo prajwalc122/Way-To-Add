@@ -1,0 +1,21 @@
+Syntax of PL/SQL:-
+
+DECLARE
+  --declare the variable
+BEGIN
+  --excutable part
+EXCEPTION
+  --handales the error 
+END;
+/
+
+Examples :-
+
+DECLARE
+  a numbers:=10;
+  b numbers:=20;
+  c numbers;
+BEGIN
+  DBMS_OUTPUT.PUT_LINE('HELLO PRAJWAL');
+END;
+/
