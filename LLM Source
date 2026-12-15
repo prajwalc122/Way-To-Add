@@ -1,0 +1,202 @@
+# Large Language Model (LLM) - Complete Concept Notes
+
+## 1. What is an LLM?
+
+- An LLM is an AI model trained on huge amounts of text to understand and generate human language.
+- It is a deep neural network, mostly based on the **Transformer** architecture.
+- "Large" refers to the number of **parameters** (billions to trillions) and the size of the training data.
+- **Core task:** predict the next token (word piece) given the previous tokens. Everything else (answering, coding, translating, summarizing) comes from doing this very well.
+- **Examples:** GPT series (OpenAI), Claude (Anthropic), Gemini (Google), Llama (Meta), Mistral, DeepSeek, Qwen.
+
+## 2. Where LLM Fits (AI Hierarchy)
+
+```
+Artificial Intelligence
+  > Machine Learning
+    > Deep Learning
+      > Neural Networks
+        > Transformers
+          > LLMs
+```
+
+Generative AI is the broader field of models that create text, images, audio, video, and code. LLMs are the text/code part.
+
+## 3. Key Building Blocks
+
+### 3.1 Tokens and Tokenization
+
+- Text is split into small units called **tokens** (a word, part of a word, or a symbol).
+- Example: "unbelievable" may become `un` + `believ` + `able`.
+- Each token is mapped to a number (token ID).
+- Common methods: BPE (Byte Pair Encoding), WordPiece, SentencePiece.
+- Cost, speed, and context limits are all measured in tokens. Roughly 1 token = 3/4 of an English word.
+
+### 3.2 Embeddings
+
+- Each token ID is converted into a **vector** (a list of numbers) that captures meaning.
+- Similar meanings have vectors close to each other (king and queen are close; king and banana are far).
+- **Positional encoding** is added so the model knows word order.
+
+### 3.3 Transformer Architecture
+
+- Introduced in the 2017 paper *"Attention Is All You Need"*.
+- Main parts:
+  - **Self-Attention:** each token looks at all other tokens and decides which ones matter for its meaning.
+  - **Multi-Head Attention:** several attention mechanisms run in parallel, each learning different relationships (grammar, meaning, references).
+  - **Feed-Forward Network:** processes each token's information further.
+  - **Residual connections and Layer Normalization:** keep training stable.
+  - **Stacking:** many such layers are stacked (dozens to 100+).
+
+| Type | Examples | Best for |
+|------|----------|----------|
+| Decoder-only | GPT, Claude, Llama | Text generation (most modern LLMs) |
+| Encoder-only | BERT | Understanding tasks: classification, search |
+| Encoder-Decoder | T5 | Translation, summarization |
+
+### 3.4 Parameters
+
+- Parameters are the learned numbers (weights) inside the network.
+- More parameters generally means more capacity, but also more cost and memory.
+- Example sizes: 7B, 13B, 70B, 400B+.
+- **Mixture of Experts (MoE):** only a part of the model activates for each token, giving large capacity with lower compute.
+
+### 3.5 Context Window
+
+- Maximum number of tokens the model can handle at once (input + output).
+- Ranges from a few thousand to over a million tokens in newer models.
+- Anything beyond the window is forgotten unless you provide it again.
+
+## 4. How an LLM Is Trained
+
+### Stage 1: Pre-training
+
+- Model reads trillions of tokens from books, websites, code, articles, etc.
+- Objective: predict the next token. Wrong predictions are corrected using backpropagation and gradient descent.
+- Needs thousands of GPUs/TPUs, weeks or months, and very high cost.
+- Result: a **base model** that knows language and facts but does not follow instructions well.
+
+### Stage 2: Supervised Fine-Tuning (SFT) / Instruction Tuning
+
+- Trained on high-quality question-answer pairs written by humans.
+- Teaches the model to follow instructions and respond helpfully.
+
+### Stage 3: Alignment (RLHF / RLAIF / DPO)
+
+- **RLHF:** Reinforcement Learning from Human Feedback. Humans rank answers, a reward model learns preferences, and the LLM is optimized to produce preferred answers.
+- **RLAIF:** feedback comes from AI guided by a set of principles (e.g., Constitutional AI).
+- **DPO:** a simpler method that learns directly from preference pairs.
+- Goal: make the model helpful, honest, and harmless.
+
+### Stage 4 (Modern): Reasoning Training
+
+- Reinforcement learning on problems with checkable answers (math, code) so the model learns to think step by step before answering.
+
+## 5. How an LLM Generates an Answer (Inference)
+
+1. Your prompt is tokenized.
+2. Tokens go through embeddings and transformer layers.
+3. Model outputs a probability for every possible next token.
+4. One token is chosen, added to the text, and the process repeats until finished.
+
+**Sampling controls:**
+
+| Setting | Meaning |
+|---------|---------|
+| Temperature | Low (0 to 0.3) = focused and predictable; high (0.8+) = creative and varied |
+| Top-p (nucleus) | Picks from the smallest set of tokens whose probability adds up to p |
+| Top-k | Picks from the k most likely tokens |
+| Max tokens | Limit on output length |
+| System prompt | Hidden instruction that sets behavior and role |
+
+## 6. What LLMs Can Do
+
+- Question answering and explanation
+- Writing, editing, summarizing, translating
+- Code generation, debugging, explanation
+- Data extraction and classification
+- Reasoning and math (improving rapidly)
+- Chatbots and assistants
+- Multimodal tasks (some models also handle images, audio, video, files)
+- Agents: using tools, searching the web, running code, calling APIs
+
+## 7. Limitations and Risks
+
+- **Hallucination:** confidently produces wrong or made-up information.
+- **Knowledge cutoff:** does not know events after its training data unless given search/tools.
+- **Bias:** can reflect biases present in training data.
+- **No true understanding or consciousness:** it models patterns in language.
+- **Context limit:** cannot remember beyond its window.
+- **Prompt injection and jailbreaks:** security risks when connected to tools or untrusted content.
+- **Privacy and copyright** concerns around training data.
+- **High compute, energy, and cost.**
+
+## 8. Ways to Improve or Customize an LLM
+
+### 8.1 Prompt Engineering
+
+- Write clear, specific instructions, give context, examples (few-shot), and the desired output format.
+- **Chain-of-Thought:** ask the model to reason step by step.
+
+### 8.2 RAG (Retrieval-Augmented Generation)
+
+- Combine the LLM with your own documents.
+- Flow: documents are split into chunks → converted to embeddings → stored in a vector database (ChromaDB, Pinecone, FAISS) → on a question, the most relevant chunks are retrieved → added to the prompt → LLM answers using them.
+- Benefits: up-to-date, domain-specific answers, fewer hallucinations, no retraining needed.
+
+### 8.3 Fine-Tuning
+
+- Further training on your own data to change style, format, or domain skill.
+- Methods: full fine-tuning, **LoRA**, **QLoRA** (cheaper, train only small adapter weights).
+
+### 8.4 Tool Use / Function Calling / Agents
+
+- The LLM decides to call external tools (search, calculator, database, APIs) and uses the results.
+
+## 9. Quantization and Local Running
+
+- **Quantization** reduces weight precision (16-bit to 8-bit or 4-bit) so models need less memory and run faster with small quality loss.
+- Tools to run models locally: Ollama, LM Studio, llama.cpp.
+- **Open-weight** models (Llama, Mistral, Qwen, Gemma) can be downloaded and run on your own machine; **closed** models (GPT, Claude, Gemini) are accessed through APIs.
+
+## 10. Evaluation
+
+- Benchmarks: MMLU (knowledge), GSM8K and MATH (math), HumanEval and SWE-bench (coding), and others.
+- Also human evaluation, preference rankings, and task-specific tests.
+- Metrics: accuracy, perplexity, latency, cost per token.
+
+## 11. Important Terms (Glossary)
+
+| Term | Meaning |
+|------|---------|
+| Prompt | Input given to the model |
+| Completion | Output generated by the model |
+| Token | Basic unit of text |
+| Embedding | Numeric vector representing meaning |
+| Attention | Mechanism to weigh importance of other tokens |
+| Parameter / Weight | Learned value in the network |
+| Context window | Max tokens handled at once |
+| Hallucination | Confident but false output |
+| Fine-tuning | Extra training for a specific purpose |
+| RAG | Retrieve documents, then generate answer |
+| Vector database | Stores embeddings for similarity search |
+| Inference | Using the trained model to generate output |
+| Multimodal | Handles more than text |
+| Agent | LLM that plans and uses tools to complete tasks |
+
+## 12. Real-World Applications
+
+- Customer support and college/company chatbots
+- Coding assistants
+- Education and tutoring
+- Content creation and marketing
+- Search and research assistants
+- Healthcare documentation, legal and finance document analysis
+- Data analysis and automation
+
+## 13. Summary (Quick Revision)
+
+An **LLM** is a Transformer neural network with billions of parameters, pre-trained on massive text to predict the next token, then fine-tuned and aligned with human feedback to follow instructions. It generates text token by token using probabilities.
+
+- **Strengths:** language, code, reasoning.
+- **Weaknesses:** hallucination, knowledge cutoff, bias.
+- **How to improve:** good prompts, RAG, fine-tuning, and tools.
