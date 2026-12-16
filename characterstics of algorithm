@@ -1,0 +1,7 @@
+CHARACTERSTICS OF ALGORITHM:-
+
+1.well defined input:-algorithm must be well defined and algorithm takes input from input data.
+2.well defined output:-algorithm must be well defined output and provide at least one output.
+3.finitness:-it should be finite,terminate at finite time.
+4.clear and unambigeous:-it should be solve clear and unambigeously.
+5.language independent:-the algorithm is language independent and it works on every programming language.
