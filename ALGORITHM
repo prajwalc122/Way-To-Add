@@ -1,0 +1,22 @@
+WHAT IS AN ALGORITHM?
+an algorithm is a finet set of instruction or steps used to solve a particular problem 
+
+WHY ALGORITHM NEED :
+1.SCALABILITY 
+2.REUSABILITY
+3.SOLVING COMPLEX PROBLEM
+4.OPTIMIZE THE SOLUTION 
+5.AUTOMATE THE TASK
+6.REDUCING ERRORS
+7.MANAGES THE TIME AND SPACE COMPLEXITY
+
+Strategies of Algorithm (ADA)
+Definition: Algorithm strategies are different techniques used to design and develop efficient algorithms to solve computational problems.
+
+The main strategies of algorithms are:
+1. Brute Force Method – Solves a problem by checking all possible solutions or using a direct approach.
+2. Divide and Conquer Method – Divides a large problem into smaller subproblems, solves them, and combines their results.
+3. Greedy Method – Selects the best possible choice at each step to find a solution.
+4. Dynamic Programming – Solves complex problems by breaking them into smaller overlapping subproblems and storing their results to avoid repeated calculations.
+5. Backtracking – Builds a solution step by step and goes back when a choice does not lead to a valid solution.
+6. Branch and Bound – Divides a problem into smaller parts and eliminates solutions that cannot produce a better result.
