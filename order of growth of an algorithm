@@ -1,0 +1,13 @@
+Type	Notation	Example:-
+
+1.Constant-	O(1)	Array access
+2.Logarithmic-	O(log n)	Binary Search
+3.Linear	-O(n)	Linear Search
+4.Polynomial	-O(n²)	Bubble Sort
+5.Exponential	-O(2ⁿ)	Tower of Hanoi
+6.Factorial	-O(n!)	Permutations
+
+
+Remember the order from slower growth to faster growth:
+
+O(1)<O(\log n)<O(n)<O(n^2)<O(2^n)<O(n!)
