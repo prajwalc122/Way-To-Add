@@ -1,0 +1,127 @@
+# **ASYMPTOTIC NOTATIONS IN ADA**
+
+BCA 3rd Semester – Analysis and Design of Algorithms
+
+## **1. Introduction to Asymptotic Notations**
+
+**Definition:**
+
+Asymptotic notation is a mathematical method used to describe the efficiency of an algorithm by analysing its time complexity and space complexity as the input size increases.
+
+**Purpose of Asymptotic Notations:**
+
+1. To analyse the performance of an algorithm.
+2. To measure the growth rate of an algorithm.
+3. To compare the efficiency of different algorithms.
+4. To analyse time and space complexity.
+5. To predict algorithm performance for large input sizes.
+6. To identify efficient algorithms for solving problems.
+
+## **2. Types of Asymptotic Notations**
+
+There are five main types of asymptotic notations:
+
+1. Big-O Notation (O)
+2. Big-Omega Notation (Ω)
+3. Big-Theta Notation (Θ)
+4. Little-o Notation (o)
+5. Little-Omega Notation (ω)
+
+## **3. Big-O Notation (O)**
+
+**Definition:**
+
+Big-O notation represents the upper bound of an algorithm's growth rate. It describes the maximum rate at which the running time or space requirement of an algorithm grows as the input size increases.
+
+**Characteristics:**
+
+1. Represents the upper bound of an algorithm.
+2. Commonly used for worst-case analysis.
+3. Describes the maximum growth rate.
+4. Ignores constant factors and lower-order terms.
+5. Helps analyse the performance of an algorithm.
+
+## **4. Big-Omega Notation (Ω)**
+
+**Definition:**
+
+Big-Omega notation represents the lower bound of an algorithm's growth rate. It describes the minimum rate at which the running time or space requirement of an algorithm grows as the input size increases.
+
+**Characteristics:**
+
+1. Represents the lower bound of an algorithm.
+2. Commonly associated with best-case analysis.
+3. Describes the minimum growth rate.
+4. Ignores constant factors and lower-order terms.
+5. Helps determine the lower growth limit of an algorithm.
+
+## **5. Big-Theta Notation (Θ)**
+
+**Definition:**
+
+Big-Theta notation represents the tight bound of an algorithm's growth rate. It describes both the upper and lower bounds of the running time or space requirement of an algorithm.
+
+**Characteristics:**
+
+1. Represents the tight bound of an algorithm.
+2. Provides both upper and lower bounds.
+3. Describes the exact asymptotic order of growth.
+4. Ignores constant factors and lower-order terms.
+5. Helps analyse the overall growth rate of an algorithm.
+
+## **6. Little-o Notation (o)**
+
+**Definition:**
+
+Little-o notation represents the strict upper bound of an algorithm's growth rate. It indicates that the growth rate of one function is strictly smaller than that of another function as the input size increases.
+
+**Characteristics:**
+
+1. Represents the strict upper bound.
+2. Indicates a slower growth rate.
+3. Does not represent a tight bound.
+4. Helps compare the growth rates of functions.
+
+## **7. Little-Omega Notation (ω)**
+
+**Definition:**
+
+Little-Omega notation represents the strict lower bound of an algorithm's growth rate. It indicates that the growth rate of one function is strictly greater than that of another function as the input size increases.
+
+**Characteristics:**
+
+1. Represents the strict lower bound.
+2. Indicates a faster growth rate.
+3. Does not represent a tight bound.
+4. Helps compare the growth rates of functions.
+
+## **8. Difference Between Asymptotic Notations**
+
+| Notation         | Meaning            | Bound        |
+| ---------------- | ------------------ | ------------ |
+| Big-O (O)        | Upper Bound        | Upper        |
+| Big-Omega (Ω)    | Lower Bound        | Lower        |
+| Big-Theta (Θ)    | Tight Bound        | Both         |
+| Little-o (o)     | Strict Upper Bound | Strict Upper |
+| Little-Omega (ω) | Strict Lower Bound | Strict Lower |
+
+## **9. Advantages of Asymptotic Notations**
+
+1. **Performance Analysis:** Helps analyse the efficiency of algorithms.
+2. **Algorithm Comparison:** Makes it easier to compare different algorithms.
+3. **Machine Independence:** Does not depend on hardware or programming languages.
+4. **Scalability:** Helps predict algorithm performance for large input sizes.
+5. **Complexity Analysis:** Provides a mathematical representation of time and space complexity.
+6. **Algorithm Selection:** Helps select efficient algorithms for solving problems.
+
+## **10. Limitations of Asymptotic Notations**
+
+1. **Ignores Constant Factors:** Does not consider constant factors that may affect actual execution time.
+2. **Hardware Differences:** Does not consider processor speed and memory capabilities.
+3. **Small Input Sizes:** May not provide accurate comparisons for small input sizes.
+4. **Exact Running Time:** Does not provide the actual execution time of an algorithm.
+5. **Implementation Details:** Does not consider programming language and compiler optimizations.
+
+## **11. Conclusion**
+
+Asymptotic notations are important mathematical tools used in algorithm analysis. They help measure the growth rate of algorithms, analyse time and space complexity, and compare algorithm efficiency. The five main notations are Big-O, Big-Omega, Big-Theta, Little-o and Little-Omega.
