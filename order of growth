@@ -1,0 +1,153 @@
+# **BASIC EFFICIENCY CLASSES (ORDER OF GROWTH)**
+
+BCA 3rd Semester | ADA | Unit 2
+
+## **1. Introduction**
+
+**Definition:**
+
+Basic efficiency classes are categories used to classify algorithms based on their time complexity and the rate at which their running time increases with respect to the input size.
+
+They help in understanding and comparing the performance of different algorithms.
+
+## **2. Types of Basic Efficiency Classes**
+
+### **1. Constant Time – O(1)**
+
+**Definition:**
+
+Constant time complexity means that an algorithm takes the same amount of time to execute, regardless of the input size.
+
+**Characteristics:**
+
+1. Execution time remains constant.
+2. Does not depend on input size.
+3. Provides highly efficient performance.
+4. Requires a fixed number of operations.
+
+### **2. Logarithmic Time – O(log n)**
+
+**Definition:**
+
+Logarithmic time complexity means that the execution time increases logarithmically as the input size increases. It generally occurs when the problem size is repeatedly divided into smaller parts.
+
+**Characteristics:**
+
+1. Execution time increases slowly.
+2. Problem size is repeatedly reduced.
+3. More efficient than linear time for large inputs.
+4. Commonly used in searching algorithms.
+
+### **3. Linear Time – O(n)**
+
+**Definition:**
+
+Linear time complexity means that the execution time increases directly in proportion to the input size.
+
+**Characteristics:**
+
+1. Execution time increases with input size.
+2. Processes each input element once.
+3. Number of operations is proportional to input size.
+4. Performance decreases as input size increases.
+
+### **4. Linearithmic Time – O(n log n)**
+
+**Definition:**
+
+Linearithmic time complexity means that the execution time increases in proportion to the product of the input size and its logarithm.
+
+**Characteristics:**
+
+1. Combines linear and logarithmic growth.
+2. More efficient than quadratic time for large inputs.
+3. Commonly found in efficient sorting algorithms.
+4. Suitable for processing large datasets.
+
+### **5. Quadratic Time – O(n²)**
+
+**Definition:**
+
+Quadratic time complexity means that the execution time increases proportionally to the square of the input size.
+
+**Characteristics:**
+
+1. Execution time increases rapidly with input size.
+2. Commonly occurs due to two nested loops.
+3. Requires more operations for large inputs.
+4. Less efficient than linear and linearithmic time.
+
+### **6. Cubic Time – O(n³)**
+
+**Definition:**
+
+Cubic time complexity means that the execution time increases proportionally to the cube of the input size.
+
+**Characteristics:**
+
+1. Execution time increases significantly.
+2. Commonly occurs due to three nested loops.
+3. Requires a large number of operations.
+4. Less efficient than quadratic time for large inputs.
+
+### **7. Exponential Time – O(2ⁿ)**
+
+**Definition:**
+
+Exponential time complexity means that the execution time doubles with each additional input element, resulting in a very rapid increase in the number of operations.
+
+**Characteristics:**
+
+1. Execution time increases exponentially.
+2. Number of operations grows very rapidly.
+3. Becomes inefficient even for moderately large inputs.
+4. Commonly occurs in algorithms that explore many possible combinations.
+
+### **8. Factorial Time – O(n!)**
+
+**Definition:**
+
+Factorial time complexity means that the execution time increases according to the factorial of the input size.
+
+**Characteristics:**
+
+1. Execution time increases extremely rapidly.
+2. Number of operations grows factorially.
+3. Becomes highly inefficient for large inputs.
+4. Commonly occurs when generating all possible permutations.
+
+## **3. Order of Growth (Increasing Order)**
+
+The following order represents the efficiency of algorithms from most efficient to least efficient.
+
+\\[ O(1)\<O(\log n)\<O(n) \\]
+
+\\[ \<O(n\log n)\<O(n^2)\<O(n^3) \\]
+
+\\[ \<O(2^n)\<O(3^n)\<O(n!) \\]
+
+## **4. Comparison of Basic Efficiency Classes**
+
+| Complexity | Name         | Efficiency     |
+| ---------- | ------------ | -------------- |
+| O(1)       | Constant     | Excellent      |
+| O(log n)   | Logarithmic  | Very Good      |
+| O(n)       | Linear       | Good           |
+| O(n log n) | Linearithmic | Moderate       |
+| O(n²)      | Quadratic    | Low            |
+| O(n³)      | Cubic        | Poor           |
+| O(2ⁿ)      | Exponential  | Very Poor      |
+| O(n!)      | Factorial    | Extremely Poor |
+
+## **5. Importance of Basic Efficiency Classes**
+
+1. **Performance Evaluation:** Helps evaluate the performance of algorithms.
+2. **Algorithm Comparison:** Helps compare different algorithms based on their efficiency.
+3. **Complexity Analysis:** Helps identify the time complexity of algorithms.
+4. **Algorithm Selection:** Helps choose suitable algorithms for solving problems.
+5. **Scalability:** Helps understand how algorithms perform when input size increases.
+
+## **6. Conclusion**
+
+Basic efficiency classes are used to classify algorithms based on their time complexity and growth rate. They help analyse algorithm performance and compare the efficiency of different algorithms. Constant time is generally the most efficient, whereas factorial time is among the least efficient.
+
