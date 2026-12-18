@@ -1,0 +1,12 @@
+A protocol is a set of rules that allows two or more devices to communicate and exchange data with each other.
+
+The three aspects of a protocol are:
+1. Syntax
+- It defines the format and structure of data that is to be sent or received.
+- It specifies how data is arranged during communication.
+2. Semantics
+- It defines the meaning of each section of bits that are transferred.
+- It specifies what action should be taken based on the received data.
+3. Timings
+- It defines the time at which data is transferred.
+- It also specifies the speed at which data is transferred.
