@@ -1,0 +1,26 @@
+# Context Window in Generative AI
+
+A **Context Window** is the maximum amount of information, measured in tokens, that a Large Language Model (LLM) can process at one time while generating a response.
+
+### Key Points
+1. It determines how much information an LLM can process in a single request.
+2. It includes user prompts, conversation history, and additional context.
+3. Context window capacity is measured in tokens.
+4. A larger context window allows the model to process longer conversations and documents.
+5. When the context window becomes full, older information may be truncated, summarized, or removed to make space.
+
+### Example
+If an AI model has an 8,000-token context window, it can process up to 8,000 tokens of combined input and conversation context, subject to the model's output-token allocation.
+
+### Applications
+- Long conversations.
+- Document analysis.
+- Retrieval-Augmented Generation (RAG).
+- AI chatbots.
+- Code analysis.
+
+### Difference Between Context Window and Memory
+- **Context Window:** Information available to the model during a particular request.
+- **Memory:** Information stored or retrieved for use across different conversations or interactions.
+
+**Conclusion:** A context window defines how much information an LLM can process at one time.
