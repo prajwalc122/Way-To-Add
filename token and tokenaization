@@ -1,0 +1,21 @@
+Tokens:
+Tokens are small units of text.	Tokenization is the process of breaking text into tokens.
+They are the output units.	It is the process.
+Used by LLMs to process text.	Converts text into tokens.
+-Tokenization:
+  Tokenization is the process of breaking text into tokens.
+
+	Converts text into tokens.
+  
+-Example
+Input sentence:
+
+I love Generative AI
+
+Tokenization (Process):
+
+Breaking the sentence into smaller units.
+
+Tokens (Result):
+
+["I", " love", " Generative", " AI"]
