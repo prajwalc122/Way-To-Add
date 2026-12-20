@@ -1,0 +1,12 @@
+RAG –
+1. RAG (Retrieval-Augmented Generation) is an AI technique that combines information retrieval with Large Language Models (LLMs) to generate accurate and context-aware responses using external knowledge sources.
+
+2. Data Ingestion and Text Extraction involve collecting information from PDFs, documents, websites and databases and converting it into readable text.
+
+3. Chunking and Embedding Generation divide large documents into smaller text pieces called chunks and convert them into numerical representations called vectors using embedding models.
+
+4. Vector Database Storage stores embeddings along with original text and metadata, enabling efficient information retrieval through semantic search and similarity search.
+
+5. Query Processing and Retrieval convert the user's question into an embedding and retrieve the most relevant information using techniques such as cosine similarity and Top-K retrieval.
+
+6. Context Augmentation and Response Generation pass the retrieved information along with the user's question to an LLM, which generates a relevant, context-based and grounded response while reducing hallucinations.
