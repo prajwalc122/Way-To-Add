@@ -1,0 +1,6 @@
+1. Input: Takes text, images or other data as input.
+2. Tokenization: Converts text into smaller tokens and numerical IDs.
+3. Embedding: Converts tokens into numerical vectors.
+4. Self-Attention: Understands relationships and importance between tokens.
+5. Processing: Neural network layers process the information and learn patterns.
+6. Output: Generates text, answers, translations, code or other outputs.
