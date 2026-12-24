@@ -1,0 +1,11 @@
+1. Introduction to SQL
+SQL (Structured Query Language) is a standard language used to communicate with relational databases.
+Definition
+SQL is used to create, store, retrieve, update and delete data from databases.
+Why do we use SQL?
+1. To create databases and tables.
+2. To insert data into tables.
+3. To retrieve information.
+4. To update existing records.
+5. To delete unwanted records.
+6. To manage database security.
