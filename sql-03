@@ -1,0 +1,6 @@
+CREATE TABLE ninja (
+    id NUMBER,
+    name VARCHAR2(50),
+    age NUMBER,
+    class VARCHAR2(10)
+);
