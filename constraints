@@ -1,0 +1,4 @@
+1. PRIMARY KEY – Prevents duplicate and NULL IDs.
+2. FOREIGN KEY – Connects department and student tables.
+3. UNIQUE – Prevents duplicate student names.
+4. CHECK – Allows scores only between 0 and 100.
