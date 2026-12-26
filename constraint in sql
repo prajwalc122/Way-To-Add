@@ -1,0 +1,8 @@
+1. What is a Constraint?
+A constraint is a rule applied to a table to maintain correct and valid data.
+
+There are four constraints mentioned in this question:
+1. PRIMARY KEY – Uniquely identifies each record. It cannot contain NULL or duplicate values.
+2. FOREIGN KEY – Connects two tables using a common column.
+3. UNIQUE – Does not allow duplicate values.
+4. CHECK – Allows only values that satisfy a given condition.
