@@ -1,0 +1,5 @@
+INNER JOIN in SQL
+1. INNER JOIN is used to combine two tables.
+2. It returns only matching records from both tables.
+3. The ON keyword specifies the matching columns.
+4. Non-matching records are not displayed.
