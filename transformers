@@ -1,0 +1,1 @@
+A Transformer is a deep learning architecture introduced in 2017 that uses a mechanism called Self-Attention to understand relationships between words in a sequence and process language efficiently. It is the foundation of modern Large Language Models (LLMs) such as GPT, Gemini and Llama.
