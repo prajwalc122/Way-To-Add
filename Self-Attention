@@ -1,0 +1,11 @@
+Self-Attention – 
+1. Self-Attention is a mechanism used in Transformer architecture.
+2. It helps AI understand relationships between words.
+3. It analyzes the context of a complete sentence.
+4. It uses three components: Query (Q), Key (K), and Value (V).
+5. Query identifies what information is needed.
+6. Key helps identify relevant information.
+7. Value contains the information to be collected.
+8. Softmax converts attention scores into attention weights.
+9. It helps capture long-distance relationships between words.
+10. It is a core mechanism behind modern LLMs like GPT and Gemini.
