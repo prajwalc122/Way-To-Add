@@ -1,0 +1,5 @@
+1. Install Ollama.
+2. Download an AI model.
+3. Run the model locally.
+4. Send prompts to the model.
+5. Receive AI-generated responses.
