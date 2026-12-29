@@ -1,0 +1,9 @@
+A chatbot with memory is an AI chatbot that can remember previous conversations, user preferences, and important information to provide personalized responses in future interactions.
+
+
+  HOW CHATBOT works 
+1. User sends a message.
+2. Chatbot processes the message.
+3. Important information is stored in memory.
+4. During the next conversation, relevant memories are retrieved.
+5. AI uses previous information to generate a contextual response.
