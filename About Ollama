@@ -1,3 +1,16 @@
 OLLAMA
 
 Ollama is an open-source tool that allows developers to download and run Large Language Models (LLMs) locally on their computers without depending on cloud-based AI APIs.
+
+
+# Download a model
+ollama pull llama3.2
+
+# Run the model
+ollama run llama3.2
+
+# List downloaded models
+ollama list
+
+# Check running models
+ollama ps
