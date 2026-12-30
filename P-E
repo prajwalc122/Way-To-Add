@@ -1,0 +1,40 @@
+Prompt Engineering
+
+ What is Prompt Engineering?
+
+Prompt Engineering is the process of designing and improving instructions (prompts) given to an AI model to get accurate, relevant, and useful responses.
+
+ How does it work?
+
+1. Give instructions to the AI.
+2. Provide necessary context.
+3. Specify the expected output.
+4. AI processes the prompt.
+5. AI generates a response.
+
+ Example
+
+Bad Prompt:-Explain Python.
+
+Good Prompt:(Act as a Python teacher.
+            Explain Python functions to a beginner
+            Use simple English.
+            Give one practical example.
+            Keep the explanation within 10 lines.)
+
+ Components of a Good Prompt
+
+-Role:Who should the AI act as?
+-Task:What should the AI do?
+-Context:What information does AI need?
+-Constraints:What limitations should it follow?
+-Output Format:How should the answer look?
+
+ Real-world Applications
+
+- AI chatbots
+- AI agents
+- Code generation
+- Content creation
+- RAG applications
+- Automated workflows
