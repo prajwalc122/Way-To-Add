@@ -1,0 +1,5 @@
+Time Complexity is the amount of time an algorithm takes to execute as a function of the size of the input.
+
+1. Best Case – Minimum time taken.
+2. Average Case – Expected time taken.
+3. Worst Case – Maximum time taken.
